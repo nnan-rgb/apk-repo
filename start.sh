@@ -1,2 +1,2 @@
 #!/bin/bash
-python aaas.py
+python aaaas.py
